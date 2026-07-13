@@ -1,0 +1,64 @@
+utility_id,utility_name,ownership_type
+1,"ALDER MUTUAL LIGHT CO, INC",cooperative
+2,AVISTA CORP,investor_owned
+3,BENTON RURAL ELECTRIC ASSN,cooperative
+4,"BIG BEND ELECTRIC COOP, INC",cooperative
+5,BONNEVILLE POWER ADMINISTRATION,federal
+6,CITY OF BLAINE - (WA),municipal
+7,CITY OF CENTRALIA - (WA),municipal
+8,CITY OF CHENEY - (WA),municipal
+9,CITY OF CHEWELAH,municipal
+10,CITY OF COULEE DAM - (WA),municipal
+11,CITY OF ELLENSBURG - (WA),municipal
+12,CITY OF MCCLEARY - (WA),municipal
+13,CITY OF MILTON - (WA),municipal
+14,CITY OF PORT ANGELES - (WA),municipal
+15,CITY OF RICHLAND - (WA),municipal
+16,CITY OF SEATTLE - (WA),municipal
+17,CITY OF SUMAS - (WA),municipal
+18,CITY OF TACOMA - (WA),municipal
+19,"COLUMBIA RURAL ELEC ASSN, INC",cooperative
+20,ELMHURST MUTUAL POWER & LIGHT CO,cooperative
+21,INLAND POWER & LIGHT COMPANY,cooperative
+22,LAKEVIEW LIGHT & POWER,cooperative
+23,MODERN ELECTRIC WATER COMPANY,investor_owned
+24,"NESPELEM VALLEY ELEC COOP, INC",cooperative
+25,NO KNOWN ELECTRIC UTILITY SERVICE,
+26,NON WASHINGTON STATE ELECTRIC UTILITY,
+27,"OHOP MUTUAL LIGHT COMPANY, INC",cooperative
+28,"OKANOGAN COUNTY ELEC COOP, INC",cooperative
+29,ORCAS POWER & LIGHT COOP,cooperative
+30,PACIFICORP,investor_owned
+31,PARKLAND LIGHT & WATER COMPANY,cooperative
+32,PENINSULA LIGHT COMPANY,cooperative
+33,PORTLAND GENERAL ELECTRIC CO,investor_owned
+34,PUD 1 OF SNOHOMISH COUNTY,political_subdivision
+35,PUD NO 1 OF ASOTIN COUNTY,political_subdivision
+36,PUD NO 1 OF BENTON COUNTY,political_subdivision
+37,PUD NO 1 OF CHELAN COUNTY,political_subdivision
+38,PUD NO 1 OF CLALLAM COUNTY,political_subdivision
+39,PUD NO 1 OF CLARK COUNTY - (WA),political_subdivision
+40,PUD NO 1 OF COWLITZ COUNTY,political_subdivision
+41,PUD NO 1 OF DOUGLAS COUNTY,political_subdivision
+42,PUD NO 1 OF FERRY COUNTY,political_subdivision
+43,PUD NO 1 OF FRANKLIN COUNTY,political_subdivision
+44,PUD NO 1 OF GRAYS HARBOR COUNTY,political_subdivision
+45,PUD NO 1 OF JEFFERSON COUNTY,political_subdivision
+46,PUD NO 1 OF KITTITAS COUNTY,political_subdivision
+47,PUD NO 1 OF KLICKITAT COUNTY,political_subdivision
+48,PUD NO 1 OF LEWIS COUNTY,political_subdivision
+49,PUD NO 1 OF MASON COUNTY,political_subdivision
+50,PUD NO 1 OF OKANOGAN COUNTY,political_subdivision
+51,PUD NO 1 OF PEND OREILLE COUNTY,political_subdivision
+52,PUD NO 1 OF SKAMANIA CO,political_subdivision
+53,PUD NO 1 OF WAHKIAKUM COUNTY,political_subdivision
+54,PUD NO 1 OF WHATCOM COUNTY,political_subdivision
+55,PUD NO 2 OF GRANT COUNTY,political_subdivision
+56,PUD NO 2 OF PACIFIC COUNTY,political_subdivision
+57,PUD NO 3 OF MASON COUNTY,political_subdivision
+58,PUGET SOUND ENERGY INC,investor_owned
+59,TANNER ELECTRIC COOP,cooperative
+60,TOWN OF EATONVILLE - (WA),municipal
+61,TOWN OF RUSTON - (WA),municipal
+62,TOWN OF STEILACOOM,municipal
+63,VERA IRRIGATION DISTRICT #15,political_subdivision
